@@ -325,6 +325,12 @@ amp)
     command=(amp --dangerously-allow-all)
   fi
   ;;
+zypi)
+  # zycode's command is zypi. --always-approve skips its tool prompts, and the
+  # prompt follows --, so one starting with a dash stays literal.
+  command=(zypi --always-approve)
+  [[ -n ${prompt:-} ]] && command+=(-- "$prompt")
+  ;;
 *)
   echo "Unsupported default agent: $agent" >&2
   exit 1

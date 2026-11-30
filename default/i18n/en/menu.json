@@ -935,6 +935,9 @@
   "install.ai.cli.qwen": {
     "label": "Qwen Code"
   },
+  "install.ai.cli.zycode": {
+    "label": "zycode"
+  },
   "install.ai.desktop.openclaw": {
     "label": "OpenClaw"
   },
@@ -1268,6 +1271,9 @@
   },
   "remove.ai.cli.qwen": {
     "label": "Qwen Code"
+  },
+  "remove.ai.cli.zycode": {
+    "label": "zycode"
   },
   "remove.ai.desktop.openclaw": {
     "label": "OpenClaw"
